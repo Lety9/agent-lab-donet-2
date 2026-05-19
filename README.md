@@ -2,55 +2,92 @@
 
 # Soc Ops
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+A social bingo playground for live event mixers, built with **Blazor WebAssembly**.
+
+> Turn networking prompts into a fun, interactive game for teams and events.
 
 🎮 **[Play the Game](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/)** • 📚 **[View Lab Guide](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/)**
 
 ---
 
-## 📚 Lab Guide
+## 🚀 Why this project matters
 
-| Part | Title |
-|------|-------|
-| [**00**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=00-overview) | Overview & Checklist |
-| [**01**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=01-setup) | Setup & Context Engineering |
-| [**02**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=02-design) | Design-First Frontend |
-| [**03**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=03-quiz-master) | Custom Quiz Master |
-| [**04**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=04-multi-agent) | Multi-Agent Development |
+Soc Ops is designed to make event networking easy and playful.
+Participants scan a bingo board, ask each other questions, and aim to complete a row by finding people who match the card prompts.
 
-> 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
+Ideal for:
+
+- icebreakers at conferences
+- team-building sessions
+- workshop and classroom activations
 
 ---
 
-## Prerequisites
+## ✨ Key benefits
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) or higher
+- **Playable in the browser** with Blazor WebAssembly
+- **Reusable Razor components** for game board, modal, and screen UI
+- **Clear state design** in `SocOps/Services`
+- **Editable question set** in `SocOps/Data/Questions.cs`
+- **Ready for GitHub Pages** deployment from `main`
 
-## Open in GitHub Codespaces (optional)
+---
 
-After creating your own repo from this template:
+## 🧩 Features
 
-1. Open your repo on GitHub
-2. Click **Code** → **Codespaces** → **Create codespace on main**
-3. Wait for the devcontainer to finish setup
-4. From the repository root, run:
-   ```bash
-   cd SocOps
-   dotnet run
-   ```
+- responsive bingo board UI
+- dynamic question cards
+- game rules and match detection
+- modal game summary and play controls
+- lightweight client-side architecture
 
-## Run
+---
+
+## ▶️ Try it locally
 
 ```bash
 cd SocOps
 dotnet run
 ```
 
-## Build
+Open the URL shown by the command to play.
+
+---
+
+## 🛠 Build
 
 ```bash
 cd SocOps
 dotnet build
 ```
 
-Deploys automatically to GitHub Pages on push to `main`.
+---
+
+## 📁 Project structure
+
+- `SocOps/Program.cs` — app startup and service registration
+- `SocOps/App.razor` — main app shell
+- `SocOps/Components/` — reusable UI components
+- `SocOps/Pages/` — page wrappers and navigation
+- `SocOps/Services/` — game logic and shared state
+- `SocOps/Models/` — bingo data models
+- `SocOps/Data/Questions.cs` — game questions
+- `SocOps/wwwroot/css/app.css` — global styling
+
+---
+
+## 🧠 Workshop support
+
+This repository also includes learning content for the GitHub Copilot Agent Lab:
+
+- `workshop/` — offline lab content
+- `README.es.md` — Spanish version
+- `README.pt_BR.md` — Portuguese version
+
+---
+
+## ℹ️ Notes
+
+- Prefer editing the main `SocOps/` project rather than the example `.solutions/` folders.
+- The repository is intended for learning, prototyping, and UX-focused Blazor game development.
+- GitHub Pages deploys automatically on push to `main`.

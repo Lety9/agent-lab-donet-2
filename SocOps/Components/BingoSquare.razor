@@ -5,11 +5,11 @@
     disabled="@Square.IsFreeSpace"
     class="@GetCssClasses()"
     aria-pressed="@Square.IsMarked"
-    aria-label="@(Square.IsFreeSpace ? "Free space" : Square.Text)">
+    aria-label="@(Square.IsFreeSpace ? "Espacio libre" : Square.Text)">
     <span class="wrap-break-word hyphens-auto">@Square.Text</span>
     @if (Square.IsMarked && !Square.IsFreeSpace)
     {
-        <span class="absolute top-0.5 right-0.5 text-green-600 text-xs">✓</span>
+        <span class="absolute top-1 right-1 text-green-600 text-sm font-bold">✓</span>
     }
 </button>
 
@@ -25,15 +25,15 @@
 
     private string GetCssClasses()
     {
-        var baseClasses = "relative flex items-center justify-center p-1 text-center border border-gray-300 rounded transition-all duration-150 select-none min-h-[60px] text-xs leading-tight";
+        var baseClasses = "relative flex items-center justify-center p-2 text-center border rounded-lg transition-all duration-150 select-none min-h-[72px] text-xs leading-snug font-medium";
 
         var stateClasses = Square.IsMarked
             ? IsWinning
-                ? "bg-amber-200 border-amber-400 text-amber-900"
-                : "bg-marked border-marked-border text-green-800"
-            : "bg-white text-gray-700 active:bg-gray-100";
+                ? "bg-blue-100 border-2 border-blue-500 text-blue-900 shadow-md"
+                : "bg-green-50 border-2 border-green-500 text-gray-900 shadow-sm"
+            : "bg-white border border-gray-200 text-gray-800 hover:border-blue-300 hover:shadow-sm active:bg-blue-50";
 
-        var freeSpaceClasses = Square.IsFreeSpace ? "font-bold text-sm" : "";
+        var freeSpaceClasses = Square.IsFreeSpace ? "font-bold text-sm text-blue-600" : "";
 
         return $"{baseClasses} {stateClasses} {freeSpaceClasses}";
     }
